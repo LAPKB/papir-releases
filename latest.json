@@ -1,6 +1,23 @@
 {
-  "version": "0.0.0",
-  "notes": "Placeholder - will be updated by CI/CD",
-  "pub_date": "2024-01-01T00:00:00Z",
-  "platforms": {}
+  "version": "0.4.0",
+  "notes": "See release notes at https://github.com/LAPKB/papir/releases/tag/v0.4.0",
+  "pub_date": "2026-02-06T13:18:17Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK3htM2V4bEYva21Db1dWUWpnK2R1bzFRd2UwZGVUeC9kWlloM25iMFM5eUozYU5kTGRmN3Y1U3lxYTZVWis2SEZ6dElzTHlHZlNzM240cXFMVk1GL3BGNXhPSVJmRUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzcwMzgxMjk0CWZpbGU6cGFwaXIuYXBwLnRhci5negpXVUFDN1AvdGJPazFPeVBFV2lPTWhFY1VDOUlVRU95UGtleFZleS9XeEJGd2dMc0wyT1dYR0hVRXIrMlpNcUJqV2NLNXpHVEdiVVFzYlo0U2tDYktDZz09Cg==",
+      "url": "https://github.com/LAPKB/papir-releases/releases/download/v0.4.0/papir_aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK3htM2V4bEYva3VpSlRZWERxcGx5dU0wL0Y3Y1d5SVZ3cmx4QlQrL3ZDZEs1cE5reWtwcGloak5Ua3p5NzBkOVhDa1Zrb2Rna0RvSXRvRkZ1eXRGNVlkcml6YXkvMlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzcwMzgxMjcyCWZpbGU6cGFwaXIuYXBwLnRhci5negpXZVhka2d2c1NxZnZNY1JVdFBvVkUrRktWY21vdEdXbFgyV3M4ZFNtNmZ2b0F0cm5sNDVHOHI1TEgraDJ5OGFoTGFROTUzTVQ1V2hzcHZVdGp0K0dBQT09Cg==",
+      "url": "https://github.com/LAPKB/papir-releases/releases/download/v0.4.0/papir_x64.app.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK3htM2V4bEYva24reGVXWGRsQ1RlWUsvNEZXd1ZJbno2dlRSVE5kWVdYL01XSzJHc2gzRVgraFBDMWRnMFpId20wTUIrTksvVHE3YlBQWERQOElSQjVpejBYTUVVMncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzcwMzgyMjU2CWZpbGU6cGFwaXJfMC40LjBfYW1kNjQuQXBwSW1hZ2UKa05mcWFFMERMS1RoUjR4VkRzek1uSitVK2NLNm9oUGRLYkY5cVdzdk9mTG1CQTdEQ2xIVnZIM2MzK3drOVpmcGpVWC9zdWgvcnFuYjFCa2tLVUxmQnc9PQo=",
+      "url": "https://github.com/LAPKB/papir-releases/releases/download/v0.4.0/papir_0.4.0_amd64.AppImage"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRK3htM2V4bEYva2pIdktYM2ZvRjFjQVVDQkphZytZekdKamZnNGRZcXdPV1VEbnkvOEVmdmE2UEgxT29GVm5qV0t1LzBXVlZ6d1gvV2JrcHZqVTVzSTJ3Y0R1Z2RMa1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzcwMzgzNzk2CWZpbGU6cGFwaXJfMC40LjBfeDY0LXNldHVwLmV4ZQo1L3AweVQ0Y2FiNmNqTmYzdDdzRXNBMFVVMWNCL2RPL2pnS1VYSlgxVXVDTFh0NHBiWmZnU21IeVkzVmQwTUI4SEIwSVV3SzRicmdxWC9sUWFIWDVBUT09Cg==",
+      "url": "https://github.com/LAPKB/papir-releases/releases/download/v0.4.0/papir_0.4.0_x64-setup.exe"
+    }
+  }
 }
